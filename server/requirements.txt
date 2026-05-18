@@ -1,0 +1,13 @@
+flask
+flask-cors
+flask-sqlalchemy
+librosa
+numpy
+pandas
+tensorflow
+scikit-learn
+pydub
+matplotlib
+sqlalchemy
+scipy
+notebook
